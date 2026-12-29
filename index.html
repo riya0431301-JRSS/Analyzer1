@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bank Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🩸 LifeFlow Blood Bank</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#donor">Donor</a>
+        <a href="#stock">Blood Stock</a>
+        <a href="#request">Request Blood</a>
+        <a href="#admin">Dashboard</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Donate Blood, Save Lives</h1>
+    <p>Your small contribution can give someone a second chance at life.</p>
+    <a href="#donor" class="btn">Register as Donor</a>
+</section>
+
+<section class="statistics">
+    <div class="stat-card">
+        <h2 id="donorCount">0</h2>
+        <p>Registered Donors</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="requestCount">0</h2>
+        <p>Blood Requests</p>
+    </div>
+    <div class="stat-card">
+        <h2>8</h2>
+        <p>Blood Groups</p>
+    </div>
+</section>
+
+<section id="donor" class="section">
+    <h2>Donor Registration</h2>
+    <form id="donorForm">
+        <input type="text" id="donorName" placeholder="Full Name" required>
+        <input type="number" id="donorAge" placeholder="Age (18-65)"
+               min="18" max="65" required>
+        <select id="donorGender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+            <option>Prefer not to say</option>
+        </select>
+        <select id="donorBlood" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+        <input type="tel" id="donorPhone" placeholder="Phone Number"
+               pattern="[0-9]{10}" maxlength="10" required>
+        <input type="text" id="donorCity" placeholder="City" required>
+        <button type="submit">Register Donor</button>
+    </form>
+</section>
+
+<section id="stock" class="section">
+    <h2>Blood Availability</h2>
+    <p class="note">Sample demonstration stock only; not live inventory.</p>
+    <div class="stock-container" id="stockContainer"></div>
+</section>
+
+<section id="request" class="section">
+    <h2>Blood Request</h2>
+    <form id="requestForm">
+        <input type="text" id="patientName" placeholder="Patient Name" required>
+        <input type="text" id="hospitalName" placeholder="Hospital Name" required>
+        <select id="requestBlood" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+        <input type="number" id="requestUnits" placeholder="Units Required"
+               min="1" max="20" required>
+        <input type="tel" id="requestPhone" placeholder="Contact Number"
+               pattern="[0-9]{10}" maxlength="10" required>
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
+<section id="admin" class="section">
+    <h2>Admin Dashboard</h2>
+
+    <input type="search" id="searchDonor"
+           placeholder="Search donor by name or blood group">
+
+    <h3>Donor Details</h3>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Blood Group</th>
+                    <th>Phone</th>
+                    <th>City</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="donorTable"></tbody>
+        </table>
+    </div>
+
+    <h3>Blood Requests</h3>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Patient</th>
+                    <th>Hospital</th>
+                    <th>Blood Group</th>
+                    <th>Units</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="requestTable"></tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    <h3>🩸 LifeFlow Blood Bank Management System</h3>
+    <p>Every Drop Matters. Every Donor Counts.</p>
+    <p>College Project Demonstration</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
