@@ -1,0 +1,232 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f6fa;
+    color: #333;
+}
+
+header {
+    background: #b51224;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdce1;
+}
+
+.hero {
+    background: linear-gradient(120deg, #920016, #ed465a);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: white;
+    color: #b51224;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 35px 7%;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.stat-card h2 {
+    color: #b51224;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section {
+    padding: 45px 7%;
+}
+
+.section h2 {
+    color: #b51224;
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    margin: 25px 0 15px;
+}
+
+form {
+    max-width: 600px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    background: #b51224;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #850d1b;
+}
+
+.stock-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.blood-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid #b51224;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.blood-card h3 {
+    font-size: 28px;
+    color: #b51224;
+    margin-bottom: 10px;
+}
+
+.note {
+    color: #777;
+    margin-bottom: 10px;
+}
+
+#searchDonor {
+    max-width: 400px;
+    background: white;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #b51224;
+    color: white;
+}
+
+.delete-btn {
+    background: #333;
+    padding: 8px 12px;
+}
+
+footer {
+    background: #252525;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    line-height: 2;
+}
+
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .section {
+        padding: 30px 5%;
+    }
+}
